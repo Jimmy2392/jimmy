@@ -1,0 +1,31 @@
+.red{
+    color:red;
+    font-size:800px;
+}
+body{
+    animation:bg 0.5s infinite;
+}
+
+@keyframes bg{
+
+    0%{
+        background-color:rgb(58, 122, 5);
+    }
+
+    25%{
+        background-color:rgb(4, 126, 4);
+    }
+
+    50%{
+        background-color:green;
+    }
+
+    75%{
+        background-color:rgb(5, 63, 3);
+    }
+
+    100%{
+        background-color:rgb(1, 43, 7);
+    }
+
+}
